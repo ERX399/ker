@@ -6,3 +6,9 @@ github Token*
 !.dev.vars.example
 .env*
 !.env.example
+
+# cf deploy output
+.cloudflare/
+
+# local tooling
+node_modules/

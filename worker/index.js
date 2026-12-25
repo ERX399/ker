@@ -210,7 +210,7 @@ async function cachedJson(request, ctx, ttl, producer) {
   return response
 }
 
-async function routeApi(request, url, ctx) {
+export async function routeApi(request, url, ctx) {
   if (request.method !== 'GET') return json({ error: '只支持 GET 请求' }, 405, { Allow: 'GET' })
   const action = url.pathname.slice('/md/api/'.length)
 
