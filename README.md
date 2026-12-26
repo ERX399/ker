@@ -21,18 +21,9 @@ _✨ 轻量小项目集合 ✨_
 
 ---
 
-##  简易 MD 查看器
-
-轻量 Markdown 文件查看器，
-支持拖拽、点击上传或 Ctrl+O 打开 `.md` 文件
-实时渲染预览
-
-👉 [**立即体验**](https://ker.520pro.top/md)
-
----
-
 - 纯静态部署，无需后端
 - 托管于 Cloudflare
+- 小说与 Markdown 阅读器已迁移至 [txt.520pro.top](https://txt.520pro.top/)
   
 ---
 保留所有解释权
